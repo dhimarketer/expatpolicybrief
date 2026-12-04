@@ -32,9 +32,9 @@ function createPublicSurvey() {
   );
 
   radio_(form, "Where do you live?", [
-    "Male'",
-    "Hulhumale'",
-    "Villimale'",
+    "Malé",
+    "Hulhumalé",
+    "Villimalé",
     "Another inhabited island",
     "A non-administrative / resort / industrial island",
     "Prefer not to say"

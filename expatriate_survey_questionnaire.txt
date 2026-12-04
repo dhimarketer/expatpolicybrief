@@ -13,9 +13,9 @@ This survey supports an independent policy brief on expatriate labour and housin
 
 Select one.
 
-[ ] Male'
-[ ] Hulhumale'
-[ ] Villimale'
+[ ] Malé
+[ ] Hulhumalé
+[ ] Villimalé
 [ ] Another inhabited island
 [ ] A non-administrative / resort / industrial island
 [ ] Prefer not to say

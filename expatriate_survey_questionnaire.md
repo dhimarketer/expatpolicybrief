@@ -13,9 +13,9 @@ This survey supports an independent policy brief on expatriate labour and housin
 
 Select one.
 
-- ☐ Male'
-- ☐ Hulhumale'
-- ☐ Villimale'
+- ☐ Malé
+- ☐ Hulhumalé
+- ☐ Villimalé
 - ☐ Another inhabited island
 - ☐ A non-administrative / resort / industrial island
 - ☐ Prefer not to say
@@ -117,16 +117,20 @@ Circle one number for each row.
 | Crackdown on unlicensed dollar dealing and black market | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Mandatory wage payment through banks for all workers | ☐ | ☐ | ☐ | ☐ | ☐ |
 | A legal duty to hire locally first or fund a Maldivian trainee | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Setting foreign-worker permit fees to reflect the national cost (foreign exchange, housing, services) | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Requiring councils to employ 100% Maldivian staff immediately, and other public bodies at least 90%, with narrow high-talent exceptions | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Reserving jobs on Maldivian fishing vessels for Maldivian crew | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Reserving guest-facing tourism jobs (guides, reception, guest relations) for Maldivians | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Requiring resorts to present Maldivian culture, not staff's home cultures, to guests | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Reserving small food shops and canteens (including those serving expatriates) for Maldivians | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Reserving certain jobs for Maldivians (e.g. driving — taxi, delivery, company vehicles) | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Stopping expatriates from pooling money to run unlicensed transport businesses | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Reserving certain small businesses for Maldivians | ☐ | ☐ | ☐ | ☐ | ☐ |
-| Requiring pharmacies to employ Maldivian counter staff alongside foreign pharmacists | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Setting foreign-worker permit fees against a published net national cost (services + housing + remittance leakage + enforcement − value added − taxes) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A nationality-neutral occupation wage floor, paid to every nationality and enforced through bank payroll | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Requiring councils to employ 100% Maldivian staff where skills exist immediately, other public bodies 60% then 75% then 90% over 60 months, with narrow high-talent exceptions | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A rising Maldivian share (not a 100% reservation) for fishing crew on licensed Maldivian vessels | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A rising Maldivian share for guest-facing tourism jobs (guides, reception, guest relations) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A tourism conduct code that applies to all staff, Maldivian and foreign, on how the destination is presented to guests | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A rising Maldivian share for small food shops and canteens (including those serving expatriates) | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A rising Maldivian share for driving jobs (taxi, delivery, company vehicles), plus the wage floor | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Stopping groups from pooling money to run unlicensed transport businesses | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A rising Maldivian share for small businesses, with a published proportionality test | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Requiring pharmacies to employ at least one Maldivian counter or dispensing assistant per shift alongside foreign pharmacists | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A public beneficial-ownership register for basic ownership data, with sensitive data redacted | ☐ | ☐ | ☐ | ☐ | ☐ |
+| Making the local landlord who profits from unsafe worker housing liable alongside the operator | ☐ | ☐ | ☐ | ☐ | ☐ |
+| A 24-month review of the six-year permit cap that can recommend repealing it | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Requiring resorts to employ Maldivian security staff, prioritising ex-MNDF/Police | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Requiring foreign engineers, electricians and technicians to pass a Maldivian trade exam | ☐ | ☐ | ☐ | ☐ | ☐ |
 | Requiring foreign accountants and finance professionals to pass a Maldivian accounts and tax exam | ☐ | ☐ | ☐ | ☐ | ☐ |
@@ -135,7 +139,36 @@ Circle one number for each row.
 
 ---
 
-## 9. Would you support paying a small levy on expatriate worker permits to fund enforcement and worker housing?
+## 9. Willingness to work in prioritised jobs
+
+This module tests whether a reservation or a rising share would create employment or just a vacancy. For each job, would you take it at the lawful wage and conditions? If not, why?
+
+| Job | Would take it | Would not | Not sure |
+|---|---|---|---|
+| Driving (taxi, delivery, company vehicle) | ☐ | ☐ | ☐ |
+| Guest-facing tourism (guide, reception, guest relations) | ☐ | ☐ | ☐ |
+| Fishing crew on a licensed Maldivian vessel | ☐ | ☐ | ☐ |
+| Passenger-transport operations | ☐ | ☐ | ☐ |
+| Small food shop or canteen | ☐ | ☐ | ☐ |
+| Pharmacy counter or dispensing assistant | ☐ | ☐ | ☐ |
+| Security officer or supervisor | ☐ | ☐ | ☐ |
+| Construction or maintenance | ☐ | ☐ | ☐ |
+| Resort housekeeping or kitchen | ☐ | ☐ | ☐ |
+
+If you would not take a job, what is the main reason? Select all that apply.
+
+- ☐ Pay is too low
+- ☐ Conditions are unsafe or unfair
+- ☐ Hours or shift pattern
+- ☐ Location or commute
+- ☐ Status or social reasons
+- ☐ I do not have the skills or training
+- ☐ Language
+- ☐ Other: ______________________________
+
+---
+
+## 10. Would you support paying a small levy on expatriate worker permits to fund enforcement and worker housing?
 
 - ☐ Yes, definitely
 - ☐ Yes, if spent transparently
@@ -144,7 +177,7 @@ Circle one number for each row.
 
 ---
 
-## 10. Should expatriate workers live in purpose-built Worker Cities, separate from residential neighbourhoods?
+## 11. Should expatriate workers live in purpose-built Worker Cities, separate from residential neighbourhoods?
 
 Select one.
 
@@ -156,7 +189,7 @@ Select one.
 
 ---
 
-## 11. In your view, what matters most for Maldivians whose jobs are affected?
+## 12. In your view, what matters most for Maldivians whose jobs are affected?
 
 Select up to two.
 
@@ -174,7 +207,7 @@ Select up to two.
 
 ---
 
-## 12. What one action should the government take in the next 6 months?
+## 13. What one action should the government take in the next 6 months?
 
 Write a short answer. Maximum 500 characters.
 
@@ -186,7 +219,7 @@ ______________________________________________________________________________
 
 ---
 
-## 13. About you — optional
+## 14. About you — optional
 
 - Age group: ☐ Under 25 ☐ 25–34 ☐ 35–44 ☐ 45–54 ☐ 55+ ☐ Prefer not to say
 - Sex: ☐ Male ☐ Female ☐ Prefer not to say
@@ -202,4 +235,4 @@ Thank you for taking part. Your answers will help shape a realistic, lawful plan
 
 ---
 
-****Version:** 3.0 · 4 December 2026
+****Version:** 4.0 · 4 December 2026
