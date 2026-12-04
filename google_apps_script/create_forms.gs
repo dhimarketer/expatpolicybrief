@@ -1,4 +1,5 @@
-const SURVEY_VERSION = "1.1";
+const SURVEY_VERSION = "1.2";
+const SCRIPT_BUILD = "2026-12-04-1127";
 
 function createAllForms() {
   const forms = {
