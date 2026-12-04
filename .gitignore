@@ -1,0 +1,64 @@
+# OS junk
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors and IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+
+# Temporary and backup files
+*.tmp
+*.bak
+*.orig
+*.rej
+*.log
+
+# Python (survey analysis / PDF build)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+
+# Node (form tooling)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# LaTeX / Pandoc build artifacts
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.lof
+*.lot
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.dvi
+*.nav
+*.snm
+*.vrb
+build/
+dist/
+
+# Generated survey data — never commit respondent data
+data/
+responses/
+*.csv
+!sources/*.csv
+
+# Keep the published PDF(s)
+!policy_brief_draft.pdf

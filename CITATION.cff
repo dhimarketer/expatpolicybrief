@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use or cite this policy brief, please use the metadata below."
+title: "Rebalancing the Labour Market: A Maldivian-First Framework for Foreign Employment, Worker Housing and National-Priority Sectors"
+abstract: >-
+  An independent, citizen-facing policy brief proposing a Maldivian-first
+  framework for foreign employment in the Maldives, covering sectoral quotas,
+  fixed-term permits, reserved occupations, worker-housing standards, Worker
+  Cities, credential integrity and enforcement. Includes a public survey
+  questionnaire and research notes.
+authors:
+  - name: "Maldives Expatriate Labour Policy Project"
+version: "3.0"
+date-released: "2026-12-04"
+license: CC-BY-4.0
+type: report
+keywords:
+  - Maldives
+  - foreign employment
+  - expatriate workers
+  - labour market
+  - worker housing
+  - migration policy
+  - public policy
+identifiers:
+  - type: other
+    value: "working-draft-v3.0"
