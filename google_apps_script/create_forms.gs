@@ -1,4 +1,4 @@
-const SURVEY_VERSION = "1.0";
+const SURVEY_VERSION = "1.1";
 
 function createAllForms() {
   const forms = {
@@ -75,7 +75,7 @@ function createPublicSurvey() {
     "Not sure"
   ]);
 
-  paragraph_(form, "If yes, briefly what happened (optional):", {
+  longText_(form, "If yes, briefly what happened (optional):", {
     help: "Do not include names, ID numbers, phone numbers or addresses."
   });
 
@@ -153,7 +153,7 @@ function createPublicSurvey() {
     "Better enforcement of housing/safety law"
   ], { help: "Select up to two.", other: true });
 
-  paragraph_(form, "What one action should the government take in the next 6 months?", {
+  longText_(form, "What one action should the government take in the next 6 months?", {
     help: "Maximum 500 characters. Do not include names, ID numbers, phone numbers or addresses.",
     maxLength: 500
   });
@@ -206,7 +206,7 @@ function createWorkerSurvey() {
     "Prefer not to say"
   ]);
 
-  paragraph_(form, "If no, what has made it difficult? (optional)");
+  longText_(form, "If no, what has made it difficult? (optional)");
 
   radio_(form, "Does your employer hold your passport or identity documents?", [
     "Yes, all of them",
@@ -319,7 +319,7 @@ function createWorkerSurvey() {
     "Fairer recruitment fees and agents"
   ], { help: "Select up to three.", other: true });
 
-  paragraph_(form, "Is there anything else you want decision-makers to know?", {
+  longText_(form, "Is there anything else you want decision-makers to know?", {
     help: "Maximum 500 characters. Do not include names, ID numbers, phone numbers or addresses.",
     maxLength: 500
   });
@@ -464,7 +464,7 @@ function createEmployerSurvey() {
     "Prefer not to say"
   ]);
 
-  paragraph_(form, "What one change should the government make in the next 6 months?", {
+  longText_(form, "What one change should the government make in the next 6 months?", {
     help: "Maximum 500 characters.",
     maxLength: 500
   });
@@ -547,7 +547,7 @@ function text_(form, title, opts) {
   return item;
 }
 
-function paragraph_(form, title, opts) {
+function longText_(form, title, opts) {
   opts = opts || {};
   const item = form.addParagraphTextItem()
     .setTitle(title)
