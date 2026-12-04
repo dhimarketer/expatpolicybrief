@@ -12,7 +12,7 @@ This version is a rewrite around the simpler style of the qwen-style draft: elev
 
 | File | Description |
 |---|---|
-| `policy_brief_draft.md` | The full brief: problem, legal frame, eleven measures, precedents, coverage check, phasing, costs, risks, indicators, fact-check ledger, drafting instructions, sources and the author's policy notes |
+| `policy_brief_draft.md` | The full brief: problem, legal frame, eleven measures, precedents, coverage check, phasing, costs, risks, indicators, fact-check ledger, drafting instructions and sources |
 | `policy_brief_draft.pdf` | Print-ready A4 PDF of the brief |
 | `expatriate_survey_questionnaire.md` | Public survey, English, for print and online forms |
 | `expatriate_survey_questionnaire.txt` | Plain-text version for WhatsApp / print |
@@ -50,7 +50,7 @@ This version is a rewrite around the simpler style of the qwen-style draft: elev
 - UN Maldives; US Trafficking in Persons reports; Seafood Watch; ILO
 - Press: Plus, Standard, Sun, Edition, Raajje, Corporate Maldives, Miadhu, Maldives Independent, MaldivesInsight
 
-Full source list in Annex D. Verification ledger and open questions in Annex A. Author's policy notes and verbatim input in Annex E.
+Full source list in Annex D. Verification ledger and open questions in Annex A.
 
 ## Known gaps before "final"
 

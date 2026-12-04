@@ -54,6 +54,9 @@ yarn-error.log*
 build/
 dist/
 
+# Local, non-public working material — never commit
+local/
+
 # Generated survey data — never commit respondent data
 data/
 responses/
